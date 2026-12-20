@@ -15,7 +15,20 @@ To write a Python program that evaluates and prints the results of boolean and a
 8. Print the value of `d` with the label "d:".
 
 ## 💻 Program
-Add Code here
+```
+a = False
+b = (False == 0)
+c = False + True
+d = False + 5
+
+print("a is", a)
+print("b is", b)
+print("c:", c)
+print("d:", d)
+```
 
 ## Output
+<img width="450" height="367" alt="image" src="https://github.com/user-attachments/assets/4466c3bd-393a-4ed9-af98-bcba9847979f" />
+
 ## Result
+The program executed successfully
